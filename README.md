@@ -1,2 +1,2 @@
 # PhotoInstaller.exe
-My new GDI malwar3
+My new GDI malware
